@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Notepad</string>
+    <string name="imported_note">Imported note</string>
+    <string name="imported_toast">Imported \"%1$s\"</string>
+</resources>
